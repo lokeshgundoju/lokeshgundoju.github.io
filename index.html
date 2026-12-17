@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lokesh Gundoju - Semiconductor Nanofabrication &amp; Process Engineering</title>
-<meta name="description" content="Lokesh Gundoju - Electronics &amp; Communication Engineering undergraduate focused on semiconductor nanofabrication and process integration. Fabrication training at IIT Hyderabad (SPARC NanoX) and CeNSE, IISc Bengaluru; open-source process simulation; SPC and yield analytics; applied ML for manufacturing.">
+<title>Lokesh Gundoju - Semiconductor Fabrication &amp; Lithography</title>
+<meta name="description" content="Lokesh Gundoju - B.Tech student in Electronics and Communication Engineering focused on semiconductor fabrication and lithography. Supervised cleanroom lithography at CASEST and CFN, University of Hyderabad; process simulation; SPC and yield analytics.">
 <meta name="author" content="Lokesh Gundoju">
 <meta name="theme-color" content="#F4F1E9">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314130F'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23F4F1E9' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23E2451C'/%3E%3C/svg%3E">
-<meta property="og:title" content="Lokesh Gundoju - Semiconductor Nanofabrication &amp; Process Engineering">
-<meta property="og:description" content="Nanofabrication and process integration, with process modeling, SPC and applied ML as the method.">
+<meta property="og:title" content="Lokesh Gundoju - Semiconductor Fabrication &amp; Lithography">
+<meta property="og:description" content="Semiconductor fabrication and lithography, with process simulation and yield analytics.">
 <meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -213,6 +213,8 @@
   .fab .host{font-family:var(--font-mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);font-weight:500;}
   .fab p{font-size:.86rem;color:var(--muted);line-height:1.5;}
 
+  .fab:last-child:nth-child(odd){grid-column:span 2;}
+
   /* research + edu */
   .split{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start;}
   .res-list{display:flex;flex-direction:column;gap:16px;}
@@ -230,18 +232,6 @@
   .edu h4{font-size:.98rem;line-height:1.28;margin-bottom:5px;letter-spacing:-.01em;}
   .edu .inst{font-size:.85rem;color:#3B3830;line-height:1.4;}
   .edu .meta{font-family:var(--font-mono);font-size:.62rem;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin-top:6px;font-weight:700;}
-
-  /* skills */
-  .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
-  .skill{border:2px solid var(--ink);background:var(--card);padding:20px 22px;}
-  .skill h3{font-family:var(--font-mono);font-size:.6rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--accent);margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--ink);}
-  .skill li{font-size:.86rem;padding:7px 0;border-bottom:1px solid var(--line);line-height:1.4;}
-  .skill li:last-child{border-bottom:0;}
-
-  /* certs */
-  .certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;}
-  .cert{border:1.5px solid var(--ink);background:var(--card);padding:14px 16px;font-size:.86rem;line-height:1.4;display:flex;flex-direction:column;gap:4px;}
-  .cert span{font-family:var(--font-mono);font-size:.58rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);}
 
   /* contact */
   .contact{background:var(--ink);color:var(--paper);padding:80px 0;border-bottom:0;}
@@ -282,7 +272,7 @@
 
   /* ---------- RESPONSIVE ---------- */
   @media (max-width:1080px){
-    .skill-grid{grid-template-columns:repeat(2,1fr);}
+    .fab-grid{grid-template-columns:repeat(2,1fr);}
   }
   @media (max-width:960px){
     .hero-grid{grid-template-columns:1fr;gap:40px;}
@@ -318,7 +308,7 @@
     .card{padding:22px 20px;}
     .exp{padding:22px 20px;}
     .fab{padding:20px 20px;}
-    .skill-grid{grid-template-columns:1fr;}
+    .fab:last-child:nth-child(odd){grid-column:auto;}
   }
   @media (max-width:420px){
     .brand svg{height:28px;}
@@ -336,7 +326,7 @@
   @media print{
     .nav,.marquee,.menu-btn,.hero-cta,.contact-actions,.socials,.scan,.wafer{display:none!important;}
     body{background:#fff;color:#000;font-size:11pt;}
-    .card,.panel,.spec,.exp,.res,.skill,.fab{box-shadow:none!important;break-inside:avoid;border-color:#333;}
+    .card,.panel,.spec,.exp,.res,.fab{box-shadow:none!important;break-inside:avoid;border-color:#333;}
     section{border-color:#999;}
     /* reversed type: printers drop backgrounds, so give it a rule instead of an ink block */
     .hero h1 .rev{background:#fff!important;color:#000!important;border:1.5px solid #000;padding:.02em .14em;}
@@ -376,8 +366,6 @@
       <a href="#experience">Experience</a>
       <a href="#training">Training</a>
       <a href="#research">Research</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
     </nav>
     <div class="nav-right">
       <a class="btn btn-solid btn-sm" href="#contact">Contact</a>
@@ -396,15 +384,15 @@
           <p class="eyebrow mono">Electronics &amp; Communication Engineering · Adikavi Nannaya University</p>
           <h1 id="hero-title">
             Semiconductor<br>
-            nanofabrication &amp;<br>
-            <span class="rev">process engineering</span>
+            fabrication &amp;<br>
+            <span class="rev">lithography</span>
           </h1>
           <p class="hero-lede">
-            My focus is <strong>nanofabrication and process integration</strong> - the fabrication flow from
-            oxidation and implantation through lithography, etch and deposition. Since I do not yet have a fab
-            to run experiments in, I work the other way round: build open-source simulators of those process
-            steps, and use <strong>SPC, yield analytics and machine learning</strong> to read what process data
-            is telling you.
+            My focus is <strong>semiconductor fabrication and lithography</strong>.
+            Since December 2026 I have been an intern in the cleanroom at CASEST and CFN, University of
+            Hyderabad, running supervised lithography steps: resist coating, mask exposure, development and
+            inspection. Alongside that, I build <strong>process simulators</strong> and use
+            <strong>SPC and yield analytics</strong> to find drift in process data.
           </p>
           <div class="hero-cta">
             <a class="btn btn-solid" href="#projects">View projects</a>
@@ -412,9 +400,9 @@
           </div>
           <div class="stats">
             <div class="stat"><b>04</b><span>Fab &amp; nanofab programmes</span></div>
-            <div class="stat"><b>07</b><span>Projects &amp; prototypes</span></div>
+            <div class="stat"><b>04</b><span>Projects</span></div>
             <div class="stat"><b>04</b><span>Preprints &amp; datasets</span></div>
-            <div class="stat"><b>03</b><span>Internships</span></div>
+            <div class="stat"><b>05</b><span>Internships</span></div>
           </div>
         </div>
 
@@ -434,20 +422,16 @@
             <div class="spec-row"><dt>Degree</dt><dd>B.Tech, ECE</dd></div>
             <div class="spec-row"><dt>Institution</dt><dd>UCE, AKNU</dd></div>
             <div class="spec-row"><dt>Expected</dt><dd>Apr 2027</dd></div>
-            <div class="spec-row"><dt>Training</dt><dd>IISc CeNSE · IIT-H</dd></div>
-            <div class="spec-row"><dt>Focus</dt><dd>Nanofab · integration</dd></div>
+            <div class="spec-row"><dt>CGPA</dt><dd>8.5 / 10</dd></div>
+            <div class="spec-row"><dt>Focus</dt><dd>Fabrication · lithography</dd></div>
           </dl>
         </aside>
       </div>
     </div>
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
-        <span>Nanofabrication</span><span>Oxidation</span><span>Ion implantation</span><span>Diffusion</span>
-        <span>Lithography</span><span>Etch &amp; deposition</span><span>Thin films</span><span>Metrology</span>
-        <span>Process integration</span><span>Cleanroom practice</span><span>Deal–Grove</span><span>GDSII</span>
-        <span>Nanofabrication</span><span>Oxidation</span><span>Ion implantation</span><span>Diffusion</span>
-        <span>Lithography</span><span>Etch &amp; deposition</span><span>Thin films</span><span>Metrology</span>
-        <span>Process integration</span><span>Cleanroom practice</span><span>Deal–Grove</span><span>GDSII</span>
+        <span>Photolithography</span><span>Resist coating</span><span>Mask exposure</span><span>Development</span><span>Inspection</span><span>Process windows</span><span>Thin-film deposition</span><span>Plasma processing</span><span>GDSII</span><span>Process simulation</span><span>SPC</span><span>Yield analytics</span>
+        <span>Photolithography</span><span>Resist coating</span><span>Mask exposure</span><span>Development</span><span>Inspection</span><span>Process windows</span><span>Thin-film deposition</span><span>Plasma processing</span><span>GDSII</span><span>Process simulation</span><span>SPC</span><span>Yield analytics</span>
       </div>
     </div>
   </section>
@@ -463,33 +447,29 @@
       <div class="about-grid">
         <div class="about-body reveal">
           <p>
-            I am an electronics undergraduate on a diploma-to-degree pathway, working toward
-            <strong>semiconductor nanofabrication and process integration</strong>. My fabrication grounding
-            comes from four programmes - SPARC NanoX at IIT Hyderabad, the Semiconductor Nanofabrication Summer
-            School at CeNSE, IISc Bengaluru, Semiconductor Fabrication 101 from Purdue / UT Austin / Intel, and
-            Duke's Nanotechnology: A Maker's Course - plus hands-on electrical characterization of
-            optoelectronic assemblies across three internships.
+            I am a B.Tech student in Electronics and Communication Engineering at Adikavi Nannaya University
+            (expected April 2027, CGPA 8.5/10), focused on
+            <strong>semiconductor fabrication and lithography</strong>. Since December 2026 I have been a
+            fabrication intern at CASEST and CFN, University of Hyderabad, where I run supervised lithography
+            steps and also supervised steps on e-beam evaporation, plasma processing, rapid thermal annealing
+            and wire bonding. My training so far: SPARC NanoX at IIT Hyderabad, the nanofabrication summer
+            school at CeNSE, IISc Bengaluru, Semiconductor Fabrication 101, and Nanotechnology: A Maker's Course.
           </p>
           <p>
-            Because a fab is not yet available to me, my method is to model the process instead: implement the
-            classical models for oxidation, implantation, diffusion and pattern transfer, benchmark them against
-            known results, and treat the simulator as a way to reason about the physics a real line runs on.
-            Alongside that I work on the data side of manufacturing - statistical process control, yield
-            analytics and ML - where the same instinct applies: find the signal, then say how confident you are
-            in it. Every project carries a limitations list: the modules that are incomplete, the figures that
-            come from public datasets rather than a fab, and the validation still to be done.
+            Most of my work so far is simulation and data analysis: a process simulator, drift-detection
+            analytics, and three preprints and one dataset (none peer reviewed). The cleanroom work is where I
+            am adding hands-on process experience. Each project below says what is still open or not yet
+            validated.
           </p>
         </div>
         <div class="interests reveal">
           <h3>Core interests</h3>
           <ul>
-            <li>Nanofabrication and process integration</li>
-            <li>Cleanroom operations</li>
-            <li>Semiconductor process modeling and simulation</li>
-            <li>Computational lithography and device/process modeling</li>
-            <li>Process characterization and metrology</li>
-            <li>2D materials and optoelectronics</li>
-            <li>Applied machine learning; embedded systems</li>
+            <li>Semiconductor fabrication and lithography</li>
+            <li>Process modeling and simulation</li>
+            <li>Process windows and electrical characterization</li>
+            <li>SPC and yield analytics</li>
+            <li>Applied machine learning for manufacturing</li>
           </ul>
         </div>
       </div>
@@ -507,7 +487,6 @@
       </div>
 
       <div class="proj-grid">
-        <!-- AttoFab -->
         <article class="card dark feature reveal">
           <div>
             <span class="badge dev"><i></i>In development</span>
@@ -515,138 +494,65 @@
             <p class="kicker">Open-source semiconductor process simulator</p>
           </div>
           <p class="desc">
-            An education-first fabrication simulator built on classical, citable textbook physics: thermal
-            oxidation (Deal-Grove, with (111)/(100) orientation dependence), Gaussian ion implantation,
-            Fick's-law diffusion, LOCOS-style masked oxidation, mask expose/develop, and cellular-automaton
-            anisotropic and isotropic etch/deposition. The 1D and 2D engines are complete; a hand-rolled
-            GDSII parser and 3D wafer mesh work, with integration still partial. Ships with a
-            physics-regression bench, a FastAPI backend, two web frontends and a CLI.
+            A semiconductor process simulator written in Rust (egui, wgpu). It runs a fabrication flow as a seven-stage recipe on a sparse voxel octree, takes GDSII masks as input, and shows the result in a 3D viewport. All 1,011 tests pass.
           </p>
           <p class="scope">
-            <b>Scope &amp; limitations</b>
-            Lithography is limited to mask expose/develop; 3D lithography is not implemented. Oxidation
-            substitutes material in place rather than modelling volume expansion, so oxide growth alone
-            creates no topography - only etch does. The Pearson-IV implant model is gated off until its
-            moment-matching is correct, and some 3D flows still run only through a Rust example.
+            <b>Open validation items</b>
+            Implant dose conservation and diffusion-oxidation coupling are still open and tracked in writing. The simulator is not yet checked against wafer data.
           </p>
           <a class="doi" href="https://github.com/LKSH-GNDJ/AttoFab" target="_blank" rel="noopener noreferrer">
             github.com/LKSH-GNDJ/AttoFab
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
           </a>
-          <div class="tags">
-            <span>Rust</span><span>Python / FastAPI</span><span>GDSII</span><span>MIT license</span>
-          </div>
+          <div class="tags"><span>Rust</span><span>egui / wgpu</span><span>GDSII</span><span>Open source</span></div>
         </article>
 
-        <!-- Double-PINN -->
-        <article class="card reveal">
-          <div>
-            <span class="badge concept"><i></i>Concept</span>
-            <h3 style="margin-top:12px">Silicon Grove / Double-PINN</h3>
-            <p class="kicker">Process-to-device modeling</p>
-          </div>
-          <p class="desc">
-            A research scaffold for connecting simplified process-physics and device-physics models through a
-            differentiable workflow - exploring how target device behaviour might inform process choices.
-          </p>
-          <p class="scope">
-            <b>Scope &amp; limitations</b>
-            Not yet validated against TCAD or experimental fabrication data.
-          </p>
-          <div class="tags"><span>Physics-informed ML</span><span>Differentiable modeling</span><span>Research prototyping</span></div>
-        </article>
-
-        <!-- Yield analytics -->
         <article class="card reveal">
           <div>
             <span class="badge proto"><i></i>Prototype</span>
             <h3 style="margin-top:12px">Wafer Process Monitoring &amp; Yield Analytics</h3>
-            <p class="kicker">Time-series drift and anomaly detection</p>
+            <p class="kicker">SPC and anomaly detection</p>
           </div>
           <p class="desc">
-            Time-series analytics for detecting process drift and anomalies, built on statistical process-control
-            methods - EWMA and CUSUM - combined with model-based anomaly detection and root-cause analysis.
+            EWMA and CUSUM control charts with model-based anomaly detection. On test datasets, this separated real drift from false alarms. I also ran a benchmark on the public SECOM dataset (1,567 runs, 104 failures): an ensemble model reached ROC-AUC 0.95, and SHAP ranked the sensors that drive failure.
           </p>
           <p class="scope">
-            <b>Scope &amp; limitations</b>
-            Results come from evaluated datasets and prototypes, not from a production semiconductor fab.
+            <b>Reading the results</b>
+            These are dataset results, not production-fab performance. SECOM sensors are anonymised, so excursions were traced to sensors, not to process steps.
           </p>
-          <div class="tags"><span>SPC</span><span>Time-series</span><span>Anomaly detection</span><span>Root-cause analysis</span></div>
+          <div class="tags"><span>Python</span><span>SPC</span><span>EWMA / CUSUM</span><span>Anomaly detection</span><span>XGBoost</span><span>SHAP</span></div>
         </article>
 
-        <!-- SECOM -->
-        <article class="card reveal">
-          <div>
-            <span class="badge bench"><i></i>Benchmark</span>
-            <h3 style="margin-top:12px">SECOM ML Benchmark</h3>
-            <p class="kicker">Semiconductor manufacturing dataset</p>
-          </div>
-          <p class="desc">
-            Analysis of the public SECOM dataset - 1,567 observations and 104 failure labels - using multiple
-            ensemble models and feature-analysis methods to separate yield-limiting signals from sensor noise.
-          </p>
-          <p class="scope">
-            <b>Reading the number</b>
-            Reported ROC-AUC of 0.95 is a dataset result. It is not production-line performance and should not
-            be read as one.
-          </p>
-          <div class="tags"><span>Ensemble ML</span><span>XGBoost</span><span>SHAP</span><span>Model evaluation</span></div>
-        </article>
-
-        <!-- AttoCore -->
         <article class="card reveal">
           <div>
             <span class="badge proto"><i></i>Prototype</span>
-            <h3 style="margin-top:12px">AttoCore</h3>
-            <p class="kicker">Neuromorphic RTL prototype</p>
+            <h3 style="margin-top:12px">AttoSpike</h3>
+            <p class="kicker">Neuromorphic RTL and device-physics prototype</p>
           </div>
           <p class="desc">
-            A synthesizable leaky integrate-and-fire neuron architecture with synaptic crossbar and STDP
-            concepts. A configuration audit identified and corrected a fixed-width accumulator overflow issue.
-          </p>
-          <p class="scope">
-            <b>Scope &amp; limitations</b>
-            RTL testbenches still require execution in a Verilog simulator.
-          </p>
-          <div class="tags"><span>RTL</span><span>Digital design</span><span>Verilog concepts</span><span>Neuromorphic computing</span></div>
-        </article>
-
-        <!-- CAPHA -->
-        <article class="card reveal">
-          <div>
-            <span class="badge proto"><i></i>Prototype</span>
-            <h3 style="margin-top:12px">CAPHA</h3>
-            <p class="kicker">Embedded / IoT &amp; TinyML</p>
-          </div>
-          <p class="desc">
-            Embedded and IoT project work covering edge anomaly-detection concepts and TinyML workflows,
-            with inference intended to run locally rather than in the cloud.
-          </p>
-          <p class="scope">
-            <b>Scope &amp; limitations</b>
-            Concept and workflow stage; deployed field data is not yet part of the work.
-          </p>
-          <div class="tags"><span>Embedded systems</span><span>IoT</span><span>TinyML</span><span>Edge analytics</span></div>
-        </article>
-
-        <!-- AttoSense -->
-        <article class="card reveal">
-          <div>
-            <span class="badge proto"><i></i>Prototype</span>
-            <h3 style="margin-top:12px">AttoSense</h3>
-            <p class="kicker">Multimodal NLU service</p>
-          </div>
-          <p class="desc">
-            An intent-analysis service built on zero-shot intent discovery and multimodal auditing: a FastAPI
-            microservice wrapping Groq Whisper for speech transcription and Llama-3.2-Vision for reading
-            visual input, so an intent can be resolved from voice and image as well as from text.
+            A leaky-integrate-and-fire neuron, an STDP crossbar and an AER router, written in Verilog and checked against cycle-accurate Python models. Verification covered 11 testbenches, 40 seeds and 104 configurations, and it caught all 23 deliberately broken variants.
           </p>
           <p class="scope">
             <b>Scope</b>
-            Personal project. The description covers architecture and capability; no benchmark or deployment
-            figures are attached to it.
+            Checked in simulation against Python reference models.
           </p>
-          <div class="tags"><span>FastAPI</span><span>Groq Whisper</span><span>Llama-3.2-Vision</span><span>Zero-shot NLU</span></div>
+          <div class="tags"><span>Verilog</span><span>Python</span><span>RTL verification</span></div>
+        </article>
+
+        <article class="card feature reveal">
+          <div>
+            <span class="badge concept"><i></i>Concept</span>
+            <h3 style="margin-top:12px">Silicon Grove</h3>
+            <p class="kicker">Process-to-device modeling concept</p>
+          </div>
+          <p class="desc">
+            A research scaffold that links simple process and device physics models in one differentiable workflow (physics-informed ML).
+          </p>
+          <p class="scope">
+            <b>Scope &amp; limitations</b>
+            TCAD and experimental validation are still missing.
+          </p>
+          <div class="tags"><span>Python</span><span>Physics-informed ML</span></div>
         </article>
       </div>
     </div>
@@ -663,27 +569,23 @@
       <div class="exp-list">
         <article class="exp reveal">
           <div>
-            <h3>Embedded &amp; IoT Intern</h3>
-            <p class="org">Uni Convergence Technologies</p>
-            <p class="when">May 2025 - Jun 2025</p>
+            <h3>Semiconductor Fabrication Intern</h3>
+            <p class="org">CASEST and CFN, University of Hyderabad</p>
+            <p class="when">Dec 2026 - Mar 2027</p>
           </div>
-          <p>
-            High-precision electrical characterization and functional quality control for optoelectronic PCB
-            assemblies. Optimized production and testing workflows across multiple assembly phases, and wrote
-            structured testing protocols to evaluate hardware quality and reduce initial assembly defects.
-            Worked on TinyML and edge anomaly-detection concepts within embedded/IoT workflows.
-          </p>
+          <div>
+            <p>Run supervised lithography steps: resist spin coating (Polos), mask alignment and exposure (SUSS MicroTec), wet-bench development and cleaning, and optical inspection of patterned dies. Also supervised steps on e-beam evaporation (HHV Auto 500), plasma processing (Oxford PlasmaPro 100 Cobra), rapid thermal annealing (AnnealSys AS-One) and wire bonding (West Bond).</p>
+            <p>Record process parameters and measurements for every run and compare each result with its expected process window. Supervisor: Dr. L. D. Varma Sangani.</p>
+          </div>
         </article>
         <article class="exp reveal">
           <div>
-            <h3>Product Intern</h3>
-            <p class="org">Sri Nikhil Krishna Solutions</p>
-            <p class="when">Nov 2023 - May 2024</p>
+            <h3>UAV &amp; Drone Development Intern</h3>
+            <p class="org">Trontech Labs</p>
+            <p class="when">May 2026 - Jun 2026</p>
           </div>
           <p>
-            Supported electrical characterization and functional quality checks of optoelectronic PCB
-            assemblies, including high-precision measurement procedures, production workflow optimization and
-            the development of structured test protocols to minimize initial assembly defects.
+            Built, tuned and flight-tested UAV platforms, and fixed hardware and controller-tuning faults found in test flights.
           </p>
         </article>
         <article class="exp reveal">
@@ -693,11 +595,29 @@
             <p class="when">Feb 2026 - Apr 2026</p>
           </div>
           <p>
-            Project Associate in the NLU Bot Trainer program, training and optimizing data pipelines for
-            industrial intent classification. Analysed natural-language dataset patterns to refine intent
-            detection accuracy and model processing logic, working across the intent-classification bot's
-            training workflows and data pipelines.
+            Improved data pipelines and label quality for an industrial intent-classification program and built AttoSense, a multimodal intent classifier.
           </p>
+        </article>
+        <article class="exp reveal">
+          <div>
+            <h3>Embedded &amp; IoT Intern</h3>
+            <p class="org">Uni Convergence Technologies</p>
+            <p class="when">May 2025 - Jun 2025</p>
+          </div>
+          <p>
+            Built CAPHA, a home automation system that runs TinyML anomaly detection on low-power microcontrollers.
+          </p>
+        </article>
+        <article class="exp reveal">
+          <div>
+            <h3>Product Operations Intern</h3>
+            <p class="org">Sri Nikhil Krishna Solutions</p>
+            <p class="when">Nov 2023 - May 2024</p>
+          </div>
+          <div>
+            <p>Ran electrical characterization and functional checks on optoelectronic PCB assemblies in production batches, using a spectroradiometer with integrating sphere, an LED thermal and electrical analyzer and an ESD simulator.</p>
+            <p>Kept test and inspection records, reported repeated defects to the production team and worked with the assembly and quality teams to close them.</p>
+          </div>
         </article>
       </div>
     </div>
@@ -708,9 +628,9 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="idx">04</span>
-        <h2 id="train-h">Fabrication training</h2>
+        <h2 id="train-h">Training</h2>
         <span class="rule"></span>
-        <span class="sec-note">Programme training · no process ownership claimed</span>
+        <span class="sec-note">Courses and programmes · no process ownership claimed</span>
       </div>
       <div class="fab-grid">
         <article class="fab reveal">
@@ -729,14 +649,19 @@
           <div class="top"><span class="yr">2025</span><span class="no">03</span></div>
           <h3>Semiconductor Fabrication 101</h3>
           <p class="host">Purdue / UT Austin / Intel</p>
-          <p>Foundations of the semiconductor fabrication flow, delivered jointly by Purdue University, UT
-            Austin and Intel.</p>
+          <p>Foundations of the semiconductor fabrication flow, taught jointly by Purdue University, UT Austin and Intel.</p>
         </article>
         <article class="fab reveal">
           <div class="top"><span class="yr">2024</span><span class="no">04</span></div>
           <h3>Nanotechnology: A Maker's Course</h3>
-          <p class="host">Duke / NC State / UNC · Coursera</p>
+          <p class="host">Duke / NC State / UNC (RTNN) · Coursera</p>
           <p>Maker-oriented course on nanotechnology fabrication and the tools used to build at that scale.</p>
+        </article>
+        <article class="fab reveal">
+          <div class="top"><span class="yr">2025</span><span class="no">05</span></div>
+          <h3>Six Sigma White Belt</h3>
+          <p class="host">Certification</p>
+          <p>Entry-level course in Six Sigma quality methods.</p>
         </article>
       </div>
     </div>
@@ -749,7 +674,7 @@
         <span class="idx">05</span>
         <h2 id="res-h">Research &amp; education</h2>
         <span class="rule"></span>
-        <span class="sec-note">Preprints · datasets</span>
+        <span class="sec-note">Preprints · datasets · none peer reviewed</span>
       </div>
       <div class="split">
         <div class="res-list">
@@ -794,12 +719,12 @@
               <li>
                 <h4>B.Tech, Electronics &amp; Communication Engineering</h4>
                 <p class="inst">University College of Engineering, Adikavi Nannaya University (AKNU)</p>
-                <p class="meta">Expected Apr 2027</p>
+                <p class="meta">Expected Apr 2027 · CGPA 8.5/10</p>
               </li>
               <li>
                 <h4>Diploma, Electronics &amp; Communication Engineering</h4>
                 <p class="inst">Government Polytechnic, Anaparthi · SBTET</p>
-                <p class="meta">May 2024</p>
+                <p class="meta">May 2024 · 87.58% · First Class with Distinction</p>
               </li>
             </ul>
           </div>
@@ -808,84 +733,14 @@
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="sec" aria-labelledby="skills-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="idx">06</span>
-        <h2 id="skills-h">Technical skills</h2>
-        <span class="rule"></span>
-      </div>
-      <div class="skill-grid">
-        <div class="skill reveal">
-          <h3>Fab &amp; process</h3>
-          <ul>
-            <li>Process flow: oxidation → litho → etch/deposition</li>
-            <li>Classical process-model implementation</li>
-            <li>Computational lithography fundamentals</li>
-            <li>SPC · DOE concepts</li>
-            <li>Yield analytics</li>
-            <li>Root-cause analysis</li>
-          </ul>
-        </div>
-        <div class="skill reveal">
-          <h3>Programming / data</h3>
-          <ul>
-            <li>Python</li>
-            <li>Rust</li>
-            <li>C / C++</li>
-            <li>Data preprocessing</li>
-            <li>Time-series analysis</li>
-            <li>Ensemble ML · XGBoost · SHAP</li>
-            <li>Model evaluation</li>
-            <li>FastAPI · Git · Docker</li>
-          </ul>
-        </div>
-        <div class="skill reveal">
-          <h3>Hardware / systems</h3>
-          <ul>
-            <li>Electrical characterization</li>
-            <li>Verilog / RTL concepts</li>
-            <li>OpenLane</li>
-            <li>SkyWater 130 nm PDK exposure</li>
-            <li>Embedded systems · TinyML</li>
-            <li>Altium PCB</li>
-          </ul>
-        </div>
-        <div class="skill reveal">
-          <h3>Research practice</h3>
-          <ul>
-            <li>Technical documentation</li>
-            <li>Literature-based model comparison</li>
-            <li>Reproducible experiments</li>
-            <li>Limitations tracking</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="sec-head reveal" style="margin:56px 0 24px">
-        <span class="idx">07</span>
-        <h2 style="font-size:clamp(1.3rem,2.4vw,1.7rem)">Certifications</h2>
-        <span class="rule"></span>
-      </div>
-      <div class="certs reveal">
-        <div class="cert">PCB Basic Design<span>Altium · 2025</span></div>
-        <div class="cert">Six Sigma White Belt<span>2025</span></div>
-        <div class="cert">Principles of Generative AI<span>Infosys · 2025</span></div>
-        <div class="cert">McKinsey Forward Program<span>2025</span></div>
-        <div class="cert">ACE Multicloud Network Associate<span>Aviatrix · Dec 2025</span></div>
-      </div>
-    </div>
-  </section>
-
   <!-- CONTACT -->
   <section id="contact" class="contact" aria-labelledby="contact-h">
     <div class="wrap">
-      <p class="mono" style="color:#8E8776;margin-bottom:18px">08 - Contact</p>
+      <p class="mono" style="color:#8E8776;margin-bottom:18px">06 - Contact</p>
       <h2 id="contact-h">Get in touch</h2>
       <p>
-        Open to conversations on nanofabrication and process integration, semiconductor process modeling,
-        computational lithography, and yield/SPC analytics. The quickest route is LinkedIn.
+        Happy to talk about semiconductor fabrication and lithography, process modeling, and yield and SPC
+        analytics. The quickest route is LinkedIn.
       </p>
       <a class="biglink" href="https://linkedin.com/in/lokesh-gundoju" target="_blank" rel="noopener noreferrer">linkedin.com/in/lokesh-gundoju</a>
       <div class="contact-actions">
